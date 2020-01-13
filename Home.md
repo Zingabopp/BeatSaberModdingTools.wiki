@@ -2,8 +2,8 @@
 A set of tools and templates for creating Beat Saber mods.
 ## Visual Studio Extension
 Requires Visual Studio 2019 and contains the following:
-* The ability to set your Beat Saber directory in the extension and automatically or manually generate a csproj.user file for Beat Saber projects (detected by checking for an IPA.Loader reference).
-* A Reference Manager for easily adding Beat Saber references to the project using the BeatSaberDir project property for the HintPath.
+* The ability to [set your Beat Saber directory](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Extension-Settings) in the extension and automatically or manually generate a csproj.user file for Beat Saber projects (detected by checking for an IPA.Loader reference).
+* A [Reference Manager](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Reference-Manager) for easily adding Beat Saber references to the project using the BeatSaberDir project property for the HintPath.
 * Project Templates
   * BSIPA Plugin (Core): A bare mod template.
   * BSIPA Plugin (Disableable): A template for a mod that can be enabled/disabled while the game is running.
