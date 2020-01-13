@@ -1,4 +1,4 @@
-* You can access the Beat Saber Modding Tools extension settings by going to Extensions > Beat Saber Modding Tools > Settings...
+* You can access the Beat Saber Modding Tools extension settings by going to `Extensions > Beat Saber Modding Tools > Settings...`
 ![](https://raw.githubusercontent.com/wiki/Zingabopp/BeatSaberModdingTools/images/ExtensionSettingsMenu.png)
 * Inside the settings window:
   * Beat Saber install locations are automatically detected and will have the Steam or Oculus icon next to them.
