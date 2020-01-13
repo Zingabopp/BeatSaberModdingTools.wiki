@@ -13,5 +13,5 @@ Requires Visual Studio 2019 and contains the following:
   * BSML ViewController Template: Creates a new BSMLResourceViewController with a dependent .bsml file.
 
 ## Standalone Templates
-If you don't use the extension, the project templates can be manually added to Visual Studio.
-
+If you don't use the extension, the project templates can be manually added to Visual Studio by placing the zip files in 
+`%userprofile%\Documents\Visual Studio 2019\Templates\ProjectTemplates\Visual C#\`
