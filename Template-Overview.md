@@ -13,7 +13,7 @@ All templates share the following features:
       * Parses the manifest.json in the project's root folder and AssemblyInfo.cs and returns the GameVersion, PluginVersion, and AssemblyVersion.
       * Outputs build error messages if it's unable to parse the files or the GameVersion and AssemblyVersion don't match.
     * **ZipDir**(string DirectoryName, string ZipFileName)
-      * Creates a zip from the contents of the Directory specified in DirectoryName (The ZipRelease build target creates a `Plugins` folder inside that directory containing the mod assembly).
+      * Creates a zip from the contents of the Directory specified in DirectoryName (the ZipRelease build target creates a `Plugins` folder inside that directory containing the mod assembly).
       * The zip file uses the name specified by ZipFileName.
     * **GetCommitHash**(string ProjectDir, out string CommitShortHash)
       * Uses the `git` command with ProjectDir as the process's WorkingDirectory to determine the current commit hash, taking the first 7 characters.
