@@ -8,3 +8,13 @@ All templates share the following features:
       * This zip file has the assembly inside the Plugins folder and is ready to upload to BeatMods.
       * AssemblyVersion and BeatSaberGameVersion are read from the manifest.json.
       * This build target will also check to make sure the mod version specified in the manifest.json matches the AssemblyVersion in AssemblyInfo.cs. If they don't match, a build error will be shown in the *Error List*.
+  * Tasks:
+    * **GetManifestInfo**(out string GameVersion, out string PluginVersion, out string AssemblyVersion)
+      * Parses the manifest.json in the project's root folder and AssemblyInfo.cs and returns the GameVersion, PluginVersion, and AssemblyVersion.
+      * Outputs build error messages if it's unable to parse the files or the GameVersion and AssemblyVersion don't match.
+    * **ZipDir**(string ZipFileName, string DirectoryName)
+      * Creates a zip from the contents of the Directory specified in DirectoryName (The ZipRelease build target creates a `Plugins` folder inside that directory containing the mod assembly).
+      * The zip file uses the name specified by ZipFileName.
+    * **GetCommitHash**(string ProjectDir, out string CommitShortHash)
+      * Uses the `git` command with ProjectDir as the process's WorkingDirectory to determine the current commit hash, taking the first 7 characters.
+      * Returns `local` if it is unable to retrieve a git hash.
