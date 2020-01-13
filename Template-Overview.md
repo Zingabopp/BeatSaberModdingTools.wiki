@@ -1,5 +1,5 @@
 All templates share the following features:
-* The project will build as long as the Beat Saber references can be resolved (Either by setting *BeatSaberDir* or adding the *Reference Paths* to the project properties).
+* The project will build as long as the Beat Saber references can be resolved (either by setting *BeatSaberDir* or adding the *Reference Paths* to the project properties).
 * **BuildTargets.targets** file that contains a collection of MSBuild *Targets* and *Tasks*. This file is self-contained and can be added to (probably) any Beat Saber mod project as long as `<Import Project="BuildTargets.targets" />` is added to the csproj or csproj.user file.
   * Targets:
     * **CopyToPlugins**: Copies the built assembly .dll and portable .pdb debug file to `<BeatSaberDir>\IPA\Pending\Plugins`. The mod will be loaded the next time the game is started.
