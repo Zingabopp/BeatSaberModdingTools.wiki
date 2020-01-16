@@ -6,7 +6,7 @@ Requires Visual Studio 2019 and contains the following:
 * A [Reference Manager](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Reference-Manager) for easily adding Beat Saber references to the project using the BeatSaberDir project property for the HintPath.
 * Project Templates
   * BSIPA Plugin (Core): A bare mod template.
-  * BSIPA Plugin (Disableable): A template for a mod that can be enabled/disabled while the game is running.
+  * BSIPA Plugin (Disableable): A template for a mod that can be enabled/disabled while the game is running. Not recommended for new modders.
 * Item Templates
   * MonoBehaviour Template: Creates a new MonoBehaviour class with commonly used messages.
   * BSML File Template: Creates an empty BSML file with the schema defined.
