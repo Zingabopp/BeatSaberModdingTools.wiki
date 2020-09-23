@@ -24,4 +24,4 @@ After creating the project, there are some initial tasks you need to do before y
 
 <img src="https://raw.githubusercontent.com/wiki/Zingabopp/BeatSaberModdingTools/images/GettingStarted/GettingStarted_08.png" width="800">
 
-[Creating the Project](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Creating-the-Project) | [Adding References](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Adding References)
+[Creating the Project](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Creating-the-Project) | [Adding References](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Adding-References)
