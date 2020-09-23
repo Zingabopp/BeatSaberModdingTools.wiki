@@ -12,4 +12,4 @@ With the BeatSaberModdingTools (or templates), you can easily create a new Beat 
 <img src="https://raw.githubusercontent.com/wiki/Zingabopp/BeatSaberModdingTools/images/GettingStarted/GettingStarted_03.png" width="800">
 
 ---
-[Resolving References](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Resolving-References)
+[Home](https://github.com/Zingabopp/BeatSaberModdingTools/wiki) | [Resolving References](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Resolving-References)
