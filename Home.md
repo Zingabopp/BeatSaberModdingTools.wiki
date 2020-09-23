@@ -5,7 +5,8 @@ Requires Visual Studio 2019, install by downloading and double-clicking `BeatSab
 * The ability to [set your Beat Saber directory](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Extension-Settings) in the extension and automatically or manually generate a csproj.user file for Beat Saber projects (detected by checking for an IPA.Loader reference).
 * A [Reference Manager](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Reference-Manager) for easily adding Beat Saber references to the project using the BeatSaberDir project property for the HintPath.
 * Project Templates
-  * BSIPA Plugin (Core): A bare mod template.
+  * BSIPA Plugin (Core): A basic mod template with a MonoBehaviour controller and optional BSIPA config support.
+  * BSIPA Plugin (Bare): Pretty much the bare minimum to have a working mod.
   * BSIPA Plugin (Disableable): A template for a mod that can be enabled/disabled while the game is running. Not recommended for new modders.
 * Item Templates
   * MonoBehaviour Template: Creates a new MonoBehaviour class with commonly used messages.
