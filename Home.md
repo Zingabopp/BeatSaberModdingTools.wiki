@@ -12,6 +12,10 @@ Requires Visual Studio 2019, install by downloading and double-clicking `BeatSab
   * BSML File Template: Creates an empty BSML file with the schema defined.
   * BSML ViewController Template: Creates a new BSMLResourceViewController with a dependent .bsml file.
 
+## Getting Started
+1. Installation instructions [Here](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/How-to-Download-and-Install)
+2. Read the getting started guide [Here](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Creating-the-Project)
+
 ## Standalone Templates
 If you don't use the extension, the project templates can be manually added to Visual Studio by placing the zip files in 
 `%userprofile%\Documents\Visual Studio 2019\Templates\ProjectTemplates\Visual C#\`
