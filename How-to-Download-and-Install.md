@@ -1,5 +1,5 @@
 # Visual Studio Extension
-* Visual Studio 2019 is required.
+* Visual Studio 2019 with the `.NET desktop development` workload is required.
 * Download the `BeatSaberModdingTools.vsix` installer from the GitHub [Releases](https://github.com/Zingabopp/BeatSaberModdingTools/releases) page.
 * Run the .vsix.
 
