@@ -14,6 +14,7 @@ The project files you may work with are:
     * Used in most Beat Saber projects to override the `BeatSaberDir` property, which tells projects where to find the game assemblies (if they use this property and are correctly set up).
 You can see how the `csproj.user` file works here:
 <img src="https://raw.githubusercontent.com/wiki/Zingabopp/BeatSaberModdingTools/images/ProjectOverrides_Arrowed.png" width="800">
+
 On top you have the `csproj` file. By default this project tries to use game assemblies that are in the directory `Refs` in the Solution folder. If `Refs` doesn't exist then `BeatSaberDir` is blank. When a `csproj.user` file (shown below) is loaded, it replaces `BeatSaberDir` with its own value, in this case `I:\Steam\SteamApps\common\Beat Saber`. Now all the references that use `BeatSaberDir` in the `HintPath` will be looking in the correct folder.
 
 ---
