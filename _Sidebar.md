@@ -13,3 +13,6 @@
 * [Extension Commands](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Extension-Commands)
 * [Reference Manager](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Reference-Manager)
 * [Template Overview](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Template-Overview)
+
+### Information
+* [How Projects Work](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/How-Projects-Work)
