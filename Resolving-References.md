@@ -1,9 +1,10 @@
-After creating the project, there are some initial tasks you need to do before you start coding. You'll notice that you have some errors and your project won't build.
+After creating the project, there are some initial tasks you need to do before you start coding. You'll notice that you have some errors and your project won't build. These errors are telling you that your project doesn't know where to find the game assemblies.
 
 <img src="https://raw.githubusercontent.com/wiki/Zingabopp/BeatSaberModdingTools/images/GettingStarted/GettingStarted_04.png" width="800">
 
 ---
 * To fix the errors, right-click your project in the `Solution Explorer` -> `Beat Saber Modding Tools` -> `Set Beat Saber Directory`
+  * If the project doesn't use `BeatSaberDir` (or isn't correctly set up), you may have to use `Add Reference Paths` as well.
   * If the `Beat Saber Modding Tools` menu doesn't show up, it usually means the extension hasn't loaded yet. You can either wait or force it to load by going to `Extensions` -> `Beat Saber Modding Tools` -> `Settings...` and closing the dialog.
 
 <img src="https://raw.githubusercontent.com/wiki/Zingabopp/BeatSaberModdingTools/images/GettingStarted/GettingStarted_05.png" width="800">
