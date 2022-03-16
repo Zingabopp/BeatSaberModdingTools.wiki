@@ -4,6 +4,7 @@ After creating the project, there are some initial tasks you need to do before y
 
 ---
 * To fix the errors, right-click your project in the `Solution Explorer` -> `Beat Saber Modding Tools` -> `Set Beat Saber Directory`
+  * **Important:** If this is your first time using Beat Saber Modding Tools (or you updated Visual Studio), make sure you set your game directory in the settings. [Instructions](https://github.com/Zingabopp/BeatSaberModdingTools/wiki/Extension-Settings)
   * If the project doesn't use `BeatSaberDir` (or isn't correctly set up), you may have to use `Add Reference Paths` as well.
   * If the `Beat Saber Modding Tools` menu doesn't show up, it usually means the extension hasn't loaded yet. You can either wait or force it to load by going to `Extensions` -> `Beat Saber Modding Tools` -> `Settings...` and closing the dialog.
 
